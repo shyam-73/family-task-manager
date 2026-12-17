@@ -1,0 +1,11 @@
+# Minimal Supabase CLI config. Only used if you deploy with the CLI (see README).
+project_id = "family-room"
+
+[functions.validate-proof]
+verify_jwt = true
+[functions.delete-room]
+verify_jwt = true
+[functions.delete-account]
+verify_jwt = true
+[functions.purge-expired-proofs]
+verify_jwt = false   # protected by x-cron-secret instead
